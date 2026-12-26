@@ -1,0 +1,18 @@
+.admin{max-width:980px;padding:34px 5% 100px;margin:auto}
+.adminbar,.actions,.admin article{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.adminbar{justify-content:space-between;margin-bottom:36px}
+.admin h2{font-size:48px}
+.admin button:not(.button),.admin article a{text-decoration:underline;text-underline-offset:5px}
+.admin .active{color:var(--gold)}
+.adminbar button+button{margin-left:20px}
+.admin article{padding:24px 0;border-bottom:1px solid #dcc9a6;overflow-wrap:anywhere}
+.admin strong{flex:1}
+.admin article i{width:30px;height:30px;border-radius:50%}
+.admin .message p{width:100%;white-space:pre-wrap}
+.admin p{padding:20px 0;font-size:16px}
+.admin .login{margin:12vh auto 0;max-width:420px}
+.admin [role=status]{text-align:center}
+.admin .editor{grid-template-columns:repeat(2,minmax(0,1fr))}
+.admin input[type=color]{height:54px;padding:4px}
+.admin .actions{grid-column:1/-1}
+@media(max-width:640px){.admin .editor{grid-template-columns:1fr}.admin article span{display:none}}
